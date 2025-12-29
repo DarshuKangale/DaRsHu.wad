@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Astroverse | Astronomy Club</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to bottom, #020111, #0b0f2b);
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: cyan;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: cyan;
+        }
+
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .sections {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.6);
+            width: 280px;
+            margin: 15px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,255,255,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card h3 {
+            color: cyan;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: cyan;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ASTROVERSE</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="solar.html">Solar System</a>
+        <a href="stars.html">Stars & Galaxies</a>
+        <a href="missions.html">Space Missions</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Exploring the Universe 🌌</h2>
+    <p>
+        Astroverse is an Astronomy Club project designed to spread awareness
+        about space science, celestial objects, and human space exploration.
+        This website acts as a knowledge hub for students and space enthusiasts.
+    </p>
+</section>
+
+<section class="sections">
+
+    <div class="card">
+        <h3>☀️ Solar System</h3>
+        <p>
+            Learn about the Sun, planets, moons, and other objects that make up
+            our Solar System.
+        </p>
+        <a href="solar.html">Explore →</a>
+    </div>
+
+    <div class="card">
+        <h3>⭐ Stars & Galaxies</h3>
+        <p>
+            Understand how stars are born, their life cycle, and the structure
+            of galaxies like the Milky Way.
+        </p>
+        <a href="stars.html">Explore →</a>
+    </div>
+
+    <div class="card">
+        <h3>🚀 Space Missions</h3>
+        <p>
+            Discover important space missions, satellites, and telescopes that
+            help us explore the universe.
+        </p>
+        <a href="missions.html">Explore →</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© Astronomy Club </p>
+</footer>
+
+</body>
+</html>

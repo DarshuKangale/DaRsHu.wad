@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Solar System | Astroverse</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to bottom, #020111, #0b0f2b);
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: cyan;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: cyan;
+        }
+
+        .intro {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .intro h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            max-width: 900px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .planets {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .planet-card {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,255,255,0.2);
+            transition: transform 0.3s;
+        }
+
+        .planet-card:hover {
+            transform: scale(1.05);
+        }
+
+        .planet-card h3 {
+            color: cyan;
+            margin-bottom: 10px;
+        }
+
+        .planet-card p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ASTROVERSE</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="solar.html">Solar System</a>
+        <a href="stars.html">Stars & Galaxies</a>
+        <a href="missions.html">Space Missions</a>
+    </nav>
+</header>
+
+<section class="intro">
+    <h2>☀️ The Solar System</h2>
+    <p>
+        The Solar System consists of the Sun and all celestial objects that
+        revolve around it due to gravitational force. It includes planets,
+        moons, asteroids, comets, and dwarf planets.
+    </p>
+</section>
+
+<section class="planets">
+
+    <div class="planet-card">
+        <h3>☀️ Sun</h3>
+        <p>
+            The Sun is a massive star at the center of the Solar System.
+            It provides heat and light essential for life on Earth.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🪐 Mercury</h3>
+        <p>
+            Mercury is the smallest planet and closest to the Sun.
+            It has extreme temperature variations.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🪐 Venus</h3>
+        <p>
+            Venus is the hottest planet due to its thick atmosphere
+            rich in carbon dioxide.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🌍 Earth</h3>
+        <p>
+            Earth is the only known planet that supports life,
+            with liquid water and a protective atmosphere.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🔴 Mars</h3>
+        <p>
+            Mars is known as the Red Planet and is a major focus
+            of future human exploration.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🟠 Jupiter</h3>
+        <p>
+            Jupiter is the largest planet in the Solar System
+            with a powerful magnetic field.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🪐 Saturn</h3>
+        <p>
+            Saturn is famous for its beautiful ring system
+            made of ice and rock particles.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🔵 Uranus</h3>
+        <p>
+            Uranus rotates on its side and has a pale blue color
+            due to methane in its atmosphere.
+        </p>
+    </div>
+
+    <div class="planet-card">
+        <h3>🔵 Neptune</h3>
+        <p>
+            Neptune is the farthest planet and experiences
+            the strongest winds in the Solar System.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 Astronomy Club | Solar System Section</p>
+</footer>
+
+</body>
+</html>
